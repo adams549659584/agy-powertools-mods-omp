@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "omp",
+  "displayName": "OMP CLI",
+  "runtime": "node",
+  "entry": "adapter.mjs",
+  "defaultModel": "default",
+  "description": {
+    "zh-CN": "将本机 OMP CLI（--mode rpc）接入 Powertools 子智能体面板与官方 MCP。",
+    "en": "Bridge local OMP CLI (--mode rpc) into Powertools Subagents and official MCP."
+  },
+  "capabilities": {
+    "streaming": true,
+    "resume": true,
+    "images": false,
+    "efforts": ["minimal", "low", "medium", "high", "xhigh", "max"],
+    "permissions": ["read-only", "workspace-write", "workspace-exec", "full-access"]
+  }
+}

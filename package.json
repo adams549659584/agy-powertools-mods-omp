@@ -1,0 +1,22 @@
+{
+  "name": "agy-powertools-mods-omp",
+  "version": "1.0.0",
+  "description": "Agy Powertools Subagent Adapter v1 for OMP CLI (omp --mode rpc).",
+  "type": "module",
+  "license": "MIT",
+  "author": "local",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "files": [
+    "plugin.json",
+    "subagent-adapter.json",
+    "adapter.mjs",
+    "README.md",
+    "README_EN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/adapter.test.mjs"
+  }
+}

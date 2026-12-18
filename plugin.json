@@ -1,0 +1,7 @@
+{
+  "name": "agy-powertools-mods-omp",
+  "displayName": "OMP CLI for Powertools",
+  "version": "1.0.0",
+  "author": "local",
+  "description": "Bridge the local OMP Coding Agent CLI (--mode rpc) into Powertools Subagents and official MCP."
+}
